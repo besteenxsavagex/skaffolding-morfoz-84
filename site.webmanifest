@@ -1,0 +1,21 @@
+{
+  "name": "Строительные леса ЛЕТТО",
+  "short_name": "Строительные",
+  "description": "Рамные и хомутовые леса, вышки-туры и подмости для Москвы и области. Посчитайте комплект под свой фасад и оставьте заявку.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#F2F0EB",
+  "theme_color": "#FFBA08",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
